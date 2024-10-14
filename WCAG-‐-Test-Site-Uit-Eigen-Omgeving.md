@@ -35,7 +35,7 @@ Het is niet mogelijk om een store te kiezen om vanuit te bestellen.
 
 <img width="1234" alt="image" src="https://github.com/user-attachments/assets/b7d3ad4b-7ae2-493b-b3ce-9cf507b630bd">
 
-### Screen Reader Test
+### Screen Reader Test / interactive elements en headings and landmarks
 
 Download NVDA: https://www.nvaccess.org/download/
 
