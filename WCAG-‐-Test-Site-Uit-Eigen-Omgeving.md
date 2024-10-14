@@ -39,8 +39,11 @@ Het is niet mogelijk om een store te kiezen om vanuit te bestellen.
 
 Download NVDA: https://www.nvaccess.org/download/
 
-* Tijdens het gebruik van NVDA probeerde ik door de header heen te scrollen. Bij elke button gaf hij een grofwegge beschrijving van de button, behalve
+* Tijdens het gebruik van NVDA probeerde ik door de header heen te scrollen. Bij elke button gaf hij grofweg  een beschrijving van de button, behalve
 bij de store button. Hierbij zij hij "Button Visited Link"
 * Wanneer je Op H klikt (Skippen door heading volgens deze [Video](https://www.youtube.com/watch?v=Jao3s_CwdRU&t=149s)) Skipt hij de NEW! Kop, waardoor je nooit hoort welke pizza's nieuw zijn. 
 * Verder kan jij vrij goed erdoorheen scrollen met screen reader en is het vrij accesible. 
-* Ik zou eigenlijk nog de andere paginas willen reviewen en vooral de store, maar het dus zegmaar ONMOGELIJK om bij de store te komen. Wanneer je een pizza besteld dan word hij toegevoegd aan het winkelmandje WAAR JE DUS NIET BIJ KAN WANT DE SCREENREADER LEEST HEM VOOR ALS "Button visited link"
+* Ik zou eigenlijk nog de andere paginas willen reviewen en vooral de store, maar het is dus zegmaar ONMOGELIJK om bij de store te komen. Wanneer je een pizza besteld dan word hij toegevoegd aan het winkelmandje WAAR JE DUS NIET BIJ KAN. Want de screenreader leest de store: "Button visited link"
+* Vet handig dus. Je kan komen bij pizza's maar het daadwerkelijke bestellen (Waar ze geld aan verdienen) kom je dus nooit.
+
+
