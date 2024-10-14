@@ -12,13 +12,13 @@ Oei 😅. Eigenlijk is dat het enige wat ervan te zeggen.
 <img width="706" alt="image" src="https://github.com/user-attachments/assets/6ee09786-0026-4d44-8d40-20e785300894">
 
 #### Fouten
-* De buttons hebben geen naam waardoor ze lezen als 'button' ipv winkelmandje etc. Dit maakt het dus onmogelijk voor een gebruiker om te weten op welke knop ze klikken
-* Hetzelfde als hierboven geld voor de images. De images worden gelezen als image ipv te vertellen waar ze naartoe lijden.
-* User scalable op 0, dit betekent dat het niet mogelijk is om in te zoomen op de site.
-* De knoppen zelf hebben een te smalle plek om op te klikken. 
-* Er zijn een aantal contrast foutjes die ervoor zorgen dat het moeilijk te lezen is.
-* Geen lang attribute. Dit zorgt ervoor dat hij de site voorleest in de default langauge van de screen reader(bijvoorbeeld engels Terwijl de site staat in NL). 
-* List items zitten niet in een UL of OL!? Deze zelf is zoizo een unieke keuze, niet alleen is dit geen semantische html, ik vind het knap dat dit uberhaupt werkt. Nu skipt de screenreader deze list eigenlijk helemaal
+* De buttons hebben geen naam waardoor ze lezen als 'button' ipv winkelmandje etc. Dit maakt het dus onmogelijk voor een gebruiker om te weten op welke knop ze klikken: **Mogelijk opgelost met button ID Of Title?**
+* Hetzelfde als hierboven geld voor de images. De images worden gelezen als image ipv te vertellen waar ze naartoe lijden: **Opgelost met een alt attribute of een ID**
+* User scalable op 0, dit betekent dat het niet mogelijk is om in te zoomen op de site. **Verwijderen van user scalable?**
+* De knoppen zelf hebben een te smalle plek om op te klikken. **Href in image vergroten en op postition absolute zetten**
+* Er zijn een aantal contrast foutjes die ervoor zorgen dat het moeilijk te lezen is. **Color: (Scherpere kleur)**
+* Geen lang attribute. Dit zorgt ervoor dat hij de site voorleest in de default langauge van de screen reader(bijvoorbeeld engels Terwijl de site staat in NL): **Lang attribute toevoegen bij site.**
+* List items zitten niet in een UL of OL!? Deze zelf is zoizo een unieke keuze, niet alleen is dit geen semantische html, ik vind het knap dat dit uberhaupt werkt. Nu skipt de screenreader deze list eigenlijk helemaal: **List items in Ul zetten**
 #### Goed
 
 ## Handmatige test
