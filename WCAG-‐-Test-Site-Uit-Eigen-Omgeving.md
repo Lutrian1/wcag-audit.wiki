@@ -1,4 +1,5 @@
 # New York Pizza
+<img width="1248" alt="image" src="https://github.com/user-attachments/assets/9c0a9590-5725-4b56-bca4-0765d6dfd059">
 
 ### Waarom New York Pizza?
 Eerst wou ik eigenlijk mijn voetbal club zijn site reviewen voor toegangkelijkheid. Maar hoe leuk me dit ook leek, was ik eigenlijk vooral benieuwd naar hoe toegangkelijk mijn bijbaantje zijn site nou echt is. Iedereen ooit met welke beperking dan ook zou een pizza moeten kunnen bestellen. Vandaar de keuze om de site van mijn bijbaantje te pakken. 
