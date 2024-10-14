@@ -27,7 +27,16 @@ Oei 😅. Eigenlijk is dat het enige wat ervan te zeggen.
 
 ## Handmatige test
 
+Gebruikt van: https://web.dev/articles/how-to-review
+Screenreader test: https://www.youtube.com/watch?v=Jao3s_CwdRU&list=PLNYkxOF6rcICWx0C9LVWWVqvHlYJyqw7g&index=9
+
 Een van de belangrijkste dingen en grootste wat me eigenlijk meteen opvalt, is toen ik tab drukte in de site. De site start met een vragen tot cookie pop-up die je niet kan aanklikken omdat de tab zich bevind op de site zelf, en de optie om de cookies te accepteren nooit kan worden aangeklikt.
 
 <img width="1250" alt="image" src="https://github.com/user-attachments/assets/54fed7fc-7423-4e2a-8199-807d9170146e">
 
+Het is niet mogelijk om een store te kiezen om vanuit te bestellen
+
+<img width="1234" alt="image" src="https://github.com/user-attachments/assets/b7d3ad4b-7ae2-493b-b3ce-9cf507b630bd">
+
+### Screen Reader Test
+Download NVDA: https://www.nvaccess.org/download/
