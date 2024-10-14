@@ -21,6 +21,9 @@ Oei 😅. Eigenlijk is dat het enige wat ervan te zeggen.
 * Geen lang attribute. Dit zorgt ervoor dat hij de site voorleest in de default langauge van de screen reader(bijvoorbeeld engels Terwijl de site staat in NL): **Lang attribute toevoegen bij site.**
 * List items zitten niet in een UL of OL!? Deze zelf is zoizo een unieke keuze, niet alleen is dit geen semantische html, ik vind het knap dat dit uberhaupt werkt. Nu skipt de screenreader deze list eigenlijk helemaal: **List items in Ul zetten**
 #### Goed
+* H1, H2 enzovoort in goeie volgorde
+* Html heeft een titel
+* Geen tabindex heeft een waarde lager dan 0. Dit zorgt ervoor dat je er dus volledig doorheen kan scrollen.
 
 ## Handmatige test
 
