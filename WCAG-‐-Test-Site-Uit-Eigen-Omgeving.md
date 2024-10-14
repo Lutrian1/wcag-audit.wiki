@@ -5,7 +5,7 @@
 Eerst wou ik eigenlijk mijn voetbal club zijn site reviewen voor toegangkelijkheid. Maar hoe leuk me dit ook leek, was ik eigenlijk vooral benieuwd naar hoe toegangkelijk mijn bijbaantje zijn site nou echt is. Iedereen ooit met welke beperking dan ook zou een pizza moeten kunnen bestellen. Vandaar de keuze om de site van mijn bijbaantje te pakken. 
 
 ## Inhoudsopgave
-
+{Lighthouse Tes(https://github.com/Lutrian1/wcag-audit/wiki/WCAG-‐-Test-Site-Uit-Eigen-Omgeving#lighthouse-test)}
 ## Lighthouse Test
 <img width="1244" alt="image" src="https://github.com/user-attachments/assets/0150a420-71fc-4267-8cb5-0c496ddd4242">
 Oei 😅. Eigenlijk is dat het enige wat ervan te zeggen. 
