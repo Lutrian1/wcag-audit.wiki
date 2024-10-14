@@ -1,11 +1,25 @@
 # New York Pizza
 
-### Waarom Ney York Pizza?
-Eerst wou ik eigenlijk mijn voetbal club zijn site reviewen voor toegangkelijkheid. Maar in alle eerlijkheid, je bezoekt de site niet als je niet fully able bent. Als blind iemand kan je de sport helaas niet beoefenen. Wat me wel erg belangrijk lijkt is het kunnen bestellen van een pizza. Iedereen ooit met welke beperking dan ook zou dat moeten kunnen doen. Vandaar de keuze om de site van mijn bijbaantje te pakken. 
+### Waarom New York Pizza?
+Eerst wou ik eigenlijk mijn voetbal club zijn site reviewen voor toegangkelijkheid. Maar hoe leuk me dit ook leek, was ik eigenlijk vooral benieuwd naar hoe toegangkelijk mijn bijbaantje zijn site nou echt is. Iedereen ooit met welke beperking dan ook zou een pizza moeten kunnen bestellen. Vandaar de keuze om de site van mijn bijbaantje te pakken. 
 
 ## Inhoudsopgave
 
 ## Lighthouse Test
+<img width="1244" alt="image" src="https://github.com/user-attachments/assets/0150a420-71fc-4267-8cb5-0c496ddd4242">
+Oei 😅. Eigenlijk is dat het enige wat ervan te zeggen. 
+<img width="745" alt="image" src="https://github.com/user-attachments/assets/33577676-9a5e-432e-b85f-622a5a6255d2">
+<img width="706" alt="image" src="https://github.com/user-attachments/assets/6ee09786-0026-4d44-8d40-20e785300894">
+
+#### Fouten
+* De buttons hebben geen naam waardoor ze lezen als 'button' ipv winkelmandje etc. Dit maakt het dus onmogelijk voor een gebruiker om te weten op welke knop ze klikken
+* Hetzelfde als hierboven geld voor de images. De images worden gelezen als image ipv te vertellen waar ze naartoe lijden.
+* User scalable op 0, dit betekent dat het niet mogelijk is om in te zoomen op de site.
+* De knoppen zelf hebben een te smalle plek om op te klikken. 
+* Er zijn een aantal contrast foutjes die ervoor zorgen dat het moeilijk te lezen is.
+* Geen lang attribute. Dit zorgt ervoor dat hij de site voorleest in de default langauge van de screen reader(bijvoorbeeld engels Terwijl de site staat in NL). 
+* List items zitten niet in een UL of OL!? Deze zelf is zoizo een unieke keuze, niet alleen is dit geen semantische html, ik vind het knap dat dit uberhaupt werkt. Nu skipt de screenreader deze list eigenlijk helemaal
+#### Goed
 
 ## Handmatige test
 
