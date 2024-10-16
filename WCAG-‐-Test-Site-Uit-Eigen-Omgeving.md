@@ -46,4 +46,9 @@ bij de store button. Hierbij zij hij "Button Visited Link"
 * Ik zou eigenlijk nog de andere paginas willen reviewen en vooral de store, maar het is dus zegmaar ONMOGELIJK om bij de store te komen. Wanneer je een pizza besteld dan word hij toegevoegd aan het winkelmandje WAAR JE DUS NIET BIJ KAN. Want de screenreader leest de store: "Button visited link"
 * Vet handig dus. Je kan komen bij pizza's maar het daadwerkelijke bestellen (Waar ze geld aan verdienen) kom je dus nooit.
 
+### Conclusie
+De site voor bijvoorbeeld mensen die niet kunnen zien (of enorm slecht zient), zouden deze site niet kunnen gebruiken. Wat vgm een vrij grote groep is. Je kan altijd wel zien waar je je bevond met de TAB knop, en dat er geen TABINDEX onder de 0 is zorgde ervoor dat je vrijwel overal kon komen.
+
+Wat vind ik? Het is meer accesible dan dat de Lighthouse test zegt. Wel skippen ze een enorm belangrijk deel wat je eigenlijk voor een site dat uiteindelijk zijn doel is om iets te verkopen, je niet kan missen. 
+
 
