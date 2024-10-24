@@ -49,6 +49,6 @@ bij de store button. Hierbij zij hij "Button Visited Link"
 ### Conclusie
 De site voor bijvoorbeeld mensen die niet kunnen zien (of enorm slecht zient), zouden deze site niet kunnen gebruiken. Wat vgm een vrij grote groep is. Je kan altijd wel zien waar je je bevond met de TAB knop, en dat er geen TABINDEX onder de 0 is zorgde ervoor dat je vrijwel overal kon komen.
 
-Wat vind ik? Het is meer accesible dan dat de Lighthouse test zegt. Wel skippen ze een enorm belangrijk deel wat je eigenlijk voor een site dat uiteindelijk zijn doel is om iets te verkopen, je niet kan missen. 
+Wat vind ik? Het is meer accesible dan dat de Lighthouse test zegt. Wel skippen ze een enorm belangrijk deel wat je eigenlijk voor een site dat uiteindelijk zijn doel is om iets te verkopen, je niet kan missen. Dus moeten ze gebruik maken van Aria-Labels
 
 
